@@ -147,9 +147,9 @@ in
       # "trae"
       # "cursor"
       # "redis-insight"
-      "cc-switch"
+      # "cc-switch"
       "mlx-serve"
-      "open-design"
+      # "open-design"
 
       # others
       "karabiner-elements"

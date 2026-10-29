@@ -148,6 +148,7 @@ in
       hyperfine # A command-line benchmarking tool
       graphviz
       cloudflared # Client for various Cloudflare services, including Tunnel, Access, and DNS over HTTPS
+      android-tools
 
       # protobuf tools
       protobuf

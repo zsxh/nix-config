@@ -206,7 +206,7 @@ in
       opencode
 
       # ai tools from llm-agents.nix
-      # llm-agents.dsh
+      llm-agents.dsh
       # llm-agents.claude-code
       # llm-agents.claude-agent-acp
       # llm-agents.codex
@@ -214,7 +214,7 @@ in
       # llm-agents.opencode
       # llm-agents.pi
 
-      (pkgs.callPackage ./pkgs/deepseek-harness/package.nix { })
+      # (pkgs.callPackage ./pkgs/deepseek-harness/package.nix { })
     ];
 
   home.file = {
@@ -315,14 +315,15 @@ in
             set -p fish_complete_path (brew --prefix)/share/fish/vendor_completions.d
         end
 
-        if type -q orbctl
-            orbctl completion fish | source
-        end
+        # if type -q orbctl
+        #     orbctl completion fish | source
+        # end
       '';
       loginShellInit = '''';
       shellInit = ''
         set -g fish_greeting
-        fish_add_path -ga ~/.orbstack/bin
+        # fish_add_path -ga ~/.orbstack/bin
+        fish_add_path -ga ~/.kiri/bin
         fish_add_path -ga ~/.local/bin
         fish_add_path -ga "$HOME/.moon/bin"
 

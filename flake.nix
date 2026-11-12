@@ -30,7 +30,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     emacs-overlay = {
-      url = "github:nix-community/emacs-overlay/93a2c6b559b1d4d74e0d4c134e856a28ec7edf81";
+      url = "github:nix-community/emacs-overlay/6bc28e0887e1291a05e4391d42212766f0a60494";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # moonbit-overlay = {

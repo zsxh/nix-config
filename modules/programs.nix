@@ -110,6 +110,10 @@ in
         clone_target = "https://github.com/ddalcu/mlx-serve";
         trusted = true;
       }
+      # {
+      #   name = "poco-ai/agentero";
+      #   trusted = true;
+      # }
     ];
 
     # `brew install`
@@ -133,6 +137,8 @@ in
       "llmfit"
       "xberg-io/tap/html-to-markdown"
       "lightpanda-io/browser/lightpanda" # Lightpanda: the headless browser designed for AI and automation
+      # "agentero" # 读文献
+      "docker-credential-helper"
     ];
 
     # `brew install --cask`
@@ -140,9 +146,9 @@ in
       # dev tools
       # "lm-studio"
       "raycast"
-      "orbstack"
+      # "orbstack"
       "wireshark-app"
-      "visual-studio-code"
+      # "visual-studio-code"
       # "cherry-studio"
       # "trae"
       # "cursor"
@@ -150,6 +156,7 @@ in
       # "cc-switch"
       "mlx-serve"
       # "open-design"
+      # "skills-manager"
 
       # others
       "karabiner-elements"
@@ -164,6 +171,7 @@ in
       # "capcut"
       "telegram"
       # "comfyui"
+      "aboudjem/tap/sleepless"
 
       # BlackHole is a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency.
       # - Restart CoreAudio with the terminal command: sudo killall -9 coreaudiod

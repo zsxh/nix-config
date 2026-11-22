@@ -139,6 +139,7 @@ in
       "lightpanda-io/browser/lightpanda" # Lightpanda: the headless browser designed for AI and automation
       # "agentero" # 读文献
       "docker-credential-helper"
+      "pgsty/infra/barn" # 多节点 Linux 实验环境与原生 macOS 虚拟机, 用一份 Ansible 清单定义固定 IP 节点
     ];
 
     # `brew install --cask`
@@ -157,6 +158,7 @@ in
       "mlx-serve"
       # "open-design"
       # "skills-manager"
+      "dbx" # database client
 
       # others
       "karabiner-elements"
@@ -172,6 +174,7 @@ in
       "telegram"
       # "comfyui"
       "aboudjem/tap/sleepless"
+      "calibre"
 
       # BlackHole is a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency.
       # - Restart CoreAudio with the terminal command: sudo killall -9 coreaudiod

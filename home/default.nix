@@ -83,8 +83,8 @@ in
       delve
       gomodifytags
       gotests
-      (pkgs.callPackage ./pkgs/go/reftools.nix { }) # fillstruct
-      (pkgs.callPackage ./pkgs/go/impl.nix { }) # impl
+      # (pkgs.callPackage ./pkgs/go/reftools.nix { }) # fillstruct
+      # (pkgs.callPackage ./pkgs/go/impl.nix { }) # impl
       govulncheck
       # moonbit-bin.lsp.latest
       neocmakelsp
@@ -138,7 +138,7 @@ in
       # zsh-history-to-fish
       grpcurl
       # harlequin # The SQL IDE for Your Terminal.
-      mermaid-cli # FIXME: broken mmdc
+      # mermaid-cli # FIXME: broken mmdc
       tokei # count code
       yt-dlp
       go-grip # Preview Markdown files locally
@@ -158,13 +158,17 @@ in
       nh # https://github.com/nix-community/nh
       hydra-check # https://github.com/nix-community/hydra-check
 
+      # doc
+      # calibre # darwin broken
+      pandoc
+
       # gui apps
       # firefox-devedition-unwrapped
       # google-chrome
       brave
       # jetbrains.idea
       # kanata # TODO: cross-platform software keyboard remapper for Linux, macOS and Windows
-      dbeaver-bin
+      # dbeaver-bin
       # kotatogram-desktop
     ]
     ++ lib.optionals stdenv.hostPlatform.isDarwin [
@@ -192,7 +196,7 @@ in
     ]
     ++ [
       # ai tools
-      herdr # Agent multiplexer that lives in your terminal
+      # herdr # Agent multiplexer that lives in your terminal
       obscura # Headless browser for AI agents and web scraping
       rtk # High-performance CLI proxy that cuts up to 90% of the bash output your agent reads
       # llama-cpp

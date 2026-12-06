@@ -159,12 +159,14 @@ in
       # "open-design"
       # "skills-manager"
       "dbx" # database client
+      "kiri" # Container runtime that runs Docker images in a Linux VM
 
       # others
       "karabiner-elements"
       "scroll-reverser"
       # "firefox@developer-edition"
       "clash-verge-rev"
+      "21stware/tap/bowel"
       # "alt-tab"
       "obs"
       # "vlc"

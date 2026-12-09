@@ -182,6 +182,7 @@ in
     ++ lib.optionals stdenv.hostPlatform.isLinux [
       wireshark
       docker
+      docker-compose
       redisinsight
       telegram-desktop
 

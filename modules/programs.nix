@@ -140,6 +140,8 @@ in
       # "agentero" # 读文献
       "docker-credential-helper"
       "pgsty/infra/barn" # 多节点 Linux 实验环境与原生 macOS 虚拟机, 用一份 Ansible 清单定义固定 IP 节点
+      "docker-compose"
+      "heartleo/tap/zlib-cli"
     ];
 
     # `brew install --cask`
